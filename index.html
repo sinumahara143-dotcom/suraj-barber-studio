@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151515">
+  <title>Suraj Barber Studio | Book an Appointment</title>
+  <style>
+    :root { --bg:#101010; --panel:#1b1b1b; --gold:#d7ad63; --text:#f5f2ec; --muted:#b9b3a8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    header { padding:22px 7%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; }
+    .brand { font-weight:800; letter-spacing:1px; color:var(--gold); }
+    nav a { color:var(--text); text-decoration:none; margin-left:18px; font-size:14px; }
+    .hero { padding:76px 7% 65px; text-align:center; background:linear-gradient(135deg,#24201a,#101010 65%); }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:3px; font-size:12px; }
+    h1 { font-size:clamp(38px,7vw,66px); line-height:1.08; margin:16px 0; }
+    .hero p { max-width:620px; margin:0 auto 26px; color:var(--muted); }
+    .btn { display:inline-block; background:var(--gold); color:#17130d; border:0; border-radius:7px; padding:13px 21px; font-weight:700; text-decoration:none; cursor:pointer; }
+    section { padding:55px 7%; }
+    h2 { font-size:30px; margin:0 0 10px; }
+    .sub { color:var(--muted); margin:0 0 25px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid #333; border-radius:12px; padding:22px; }
+    .card h3 { margin:0 0 7px; color:var(--gold); }
+    .card p { color:var(--muted); margin:0; font-size:14px; }
+    .about { background:#171717; }
+    .about-box { max-width:760px; }
+    form { max-width:680px; display:grid; gap:14px; }
+    label { display:block; font-size:14px; color:var(--muted); margin-bottom:5px; }
+    input, select, textarea { width:100%; padding:13px; background:#101010; color:var(--text); border:1px solid #444; border-radius:7px; font:inherit; }
+    textarea { min-height:90px; resize:vertical; }
+    .hint { color:var(--muted); font-size:12px; }
+    footer { padding:28px 7%; border-top:1px solid #333; color:var(--muted); font-size:14px; }
+    footer a { color:var(--gold); text-decoration:none; }
+    @media(max-width:600px) { header { display:block; } nav { margin-top:12px; } nav a { margin:0 14px 0 0; } section { padding:42px 6%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">SURAJ BARBER STUDIO</div>
+    <nav><a href="#services">Services</a><a href="#about">About</a><a href="#booking">Book now</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Professional barber service</div>
+      <h1>Look Sharp.<br>Feel Confident.</h1>
+      <p>Book your haircut or grooming appointment with Suraj. Choose a service, select a date and time, and send your booking request directly.</p>
+      <a class="btn" href="#booking">Book an appointment</a>
+    </section>
+
+    <section id="services">
+      <h2>My Services</h2>
+      <p class="sub">Choose the service you want when making your booking.</p>
+      <div class="grid">
+        <article class="card"><h3>Haircut</h3><p>Clean and stylish haircut to suit your look.</p></article>
+        <article class="card"><h3>Beard Trim</h3><p>Neat beard shaping and trimming.</p></article>
+        <article class="card"><h3>Haircut + Beard</h3><p>A complete haircut and beard grooming session.</p></article>
+        <article class="card"><h3>Hair Styling</h3><p>Finishing and styling for your preferred look.</p></article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-box">
+        <div class="eyebrow">About the barber</div>
+        <h2>Suraj Mahara</h2>
+        <p class="sub">Professional Barber · 4 years of experience</p>
+        <p>I provide haircut and grooming services with care, attention and a focus on customer satisfaction. Contact me to ask about service prices and available appointment times.</p>
+        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+9779811745070" style="color:var(--gold)">9811745070</a><br>
+        <strong>Email:</strong> <a href="mailto:sm9495605@gmail.com" style="color:var(--gold)">sm9495605@gmail.com</a><br>
+        <strong>Location:</strong> Nepal — add your shop's full address here.</p>
+      </div>
+    </section>
+
+    <section id="booking">
+      <h2>Book Your Appointment</h2>
+      <p class="sub">Fill in the details. Your booking request will open in WhatsApp for you to send.</p>
+      <form id="bookingForm">
+        <div><label for="client">Your name</label><input id="client" required placeholder="Enter your name"></div>
+        <div><label for="phone">Your phone number</label><input id="phone" required type="tel" placeholder="Enter your phone number"></div>
+        <div><label for="service">Select service</label>
+          <select id="service" required>
+            <option value="">Choose a service</option>
+            <option>Haircut</option><option>Beard Trim</option><option>Haircut + Beard</option><option>Hair Styling</option><option>Other / Ask me</option>
+          </select>
+        </div>
+        <div><label for="date">Appointment date</label><input id="date" type="date" required></div>
+        <div><label for="time">Preferred time</label><input id="time" type="time" required></div>
+        <div><label for="notes">Extra details (optional)</label><textarea id="notes" placeholder="Any preferred style or other message?"></textarea></div>
+        <button class="btn" type="submit">Send booking request on WhatsApp</button>
+        <div class="hint">Your appointment is not confirmed until the barber replies and confirms the time.</div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Suraj Barber Studio</strong><br>
+    Phone: 9811745070 · Email: sm9495605@gmail.com<br>
+    © <span id="year"></span> Suraj Barber Studio
+  </footer>
+
+  <script>
+    const barberWhatsAppNumber = "9779811745070"; // Nepal country code + phone number
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const dateInput = document.getElementById("date");
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split("T")[0];
+    dateInput.min = localToday;
+
+    document.getElementById("bookingForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const booking = {
+        name: document.getElementById("client").value.trim(),
+        phone: document.getElementById("phone").value.trim(),
+        service: document.getElementById("service").value,
+        date: document.getElementById("date").value,
+        time: document.getElementById("time").value,
+        notes: document.getElementById("notes").value.trim()
+      };
+      const message =
+        "Hello Suraj, I would like to book an appointment.%0A%0A" +
+        "Name: " + encodeURIComponent(booking.name) + "%0A" +
+        "Phone: " + encodeURIComponent(booking.phone) + "%0A" +
+        "Service: " + encodeURIComponent(booking.service) + "%0A" +
+        "Date: " + encodeURIComponent(booking.date) + "%0A" +
+        "Preferred time: " + encodeURIComponent(booking.time) + "%0A" +
+        "Extra details: " + encodeURIComponent(booking.notes || "None");
+      window.open("https://wa.me/" + barberWhatsAppNumber + "?text=" + message, "_blank");
+    });
+  </script>
+</body>
+</html>
