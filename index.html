@@ -1,134 +1,39 @@
-<!DOCTYPE html>
+	<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#151515">
-  <title>Suraj Barber Studio | Book an Appointment</title>
-  <style>
-    :root { --bg:#101010; --panel:#1b1b1b; --gold:#d7ad63; --text:#f5f2ec; --muted:#b9b3a8; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
-    header { padding:22px 7%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; }
-    .brand { font-weight:800; letter-spacing:1px; color:var(--gold); }
-    nav a { color:var(--text); text-decoration:none; margin-left:18px; font-size:14px; }
-    .hero { padding:76px 7% 65px; text-align:center; background:linear-gradient(135deg,#24201a,#101010 65%); }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:3px; font-size:12px; }
-    h1 { font-size:clamp(38px,7vw,66px); line-height:1.08; margin:16px 0; }
-    .hero p { max-width:620px; margin:0 auto 26px; color:var(--muted); }
-    .btn { display:inline-block; background:var(--gold); color:#17130d; border:0; border-radius:7px; padding:13px 21px; font-weight:700; text-decoration:none; cursor:pointer; }
-    section { padding:55px 7%; }
-    h2 { font-size:30px; margin:0 0 10px; }
-    .sub { color:var(--muted); margin:0 0 25px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
-    .card { background:var(--panel); border:1px solid #333; border-radius:12px; padding:22px; }
-    .card h3 { margin:0 0 7px; color:var(--gold); }
-    .card p { color:var(--muted); margin:0; font-size:14px; }
-    .about { background:#171717; }
-    .about-box { max-width:760px; }
-    form { max-width:680px; display:grid; gap:14px; }
-    label { display:block; font-size:14px; color:var(--muted); margin-bottom:5px; }
-    input, select, textarea { width:100%; padding:13px; background:#101010; color:var(--text); border:1px solid #444; border-radius:7px; font:inherit; }
-    textarea { min-height:90px; resize:vertical; }
-    .hint { color:var(--muted); font-size:12px; }
-    footer { padding:28px 7%; border-top:1px solid #333; color:var(--muted); font-size:14px; }
-    footer a { color:var(--gold); text-decoration:none; }
-    @media(max-width:600px) { header { display:block; } nav { margin-top:12px; } nav a { margin:0 14px 0 0; } section { padding:42px 6%; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Suraj Barber Studio | Premium Grooming</title>
+<style>
+:root{--bg:#090909;--panel:#121212;--gold:#c9a66b;--gold2:#e2c58e;--muted:#aaa39a;--line:#30291f;--white:#f5f1e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090909ee;border-bottom:1px solid #2b241b;backdrop-filter:blur(12px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;color:var(--gold2);font-size:22px;letter-spacing:2px;font-weight:bold}.brand small{display:block;font:9px Arial;letter-spacing:3px;color:#b8b0a3;margin-top:2px}.links{display:flex;gap:25px;align-items:center;font-size:12px;text-transform:uppercase;letter-spacing:1px}.links a:hover{color:var(--gold2)}.btn{display:inline-block;background:var(--gold);color:#17120b;padding:13px 20px;border:1px solid var(--gold);font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,#080808 0%,#080808f2 35%,#08080865 70%,#08080830),url('https://images.unsplash.com/photo-1500808005-0e9e6f4e8b6d?auto=format&fit=crop&w=1800&q=85') center/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090909 0%,transparent 25%);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:590px;padding:90px 0}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;font-weight:bold}.hero h1{font:clamp(42px,6vw,72px)/.98 Georgia,serif;letter-spacing:-1px;text-transform:uppercase;margin:18px 0}.hero h1 span{color:var(--gold2)}.hero p{max-width:440px;color:#c3bdb4;font-size:14px;margin:22px 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.features{display:flex;gap:28px;flex-wrap:wrap;margin-top:48px;color:#d2c9ba;font-size:10px;letter-spacing:1px;text-transform:uppercase}.features span:before{content:"✦";color:var(--gold);margin-right:8px}
+section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.section-head h2{font:36px Georgia,serif;margin:8px 0 0;text-transform:uppercase}.section-head p{color:var(--muted);max-width:420px;font-size:13px;margin:0}.grid{display:grid;gap:18px}.two{grid-template-columns:1fr 1fr}.barbers{grid-template-columns:repeat(4,1fr)}.card{background:var(--panel);border:1px solid var(--line);overflow:hidden}.card img{width:100%;height:230px;object-fit:cover;display:block;filter:saturate(.75)}.card-body{padding:17px}.card h3{font:20px Georgia,serif;margin:0 0 4px}.muted{color:var(--muted);font-size:12px}.services{background:#0e0e0e}.service-list{border-top:1px solid var(--line)}.service{display:flex;justify-content:space-between;gap:15px;padding:18px 2px;border-bottom:1px solid var(--line);font-size:13px}.service strong{color:var(--gold2);white-space:nowrap}.service small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.price-note{color:#8f887e;font-size:11px;margin-top:14px}
+.members{background:linear-gradient(110deg,#17130e,#0b0b0b)}.plans{grid-template-columns:repeat(3,1fr)}.plan{padding:25px;border:1px solid var(--line);background:#0d0d0d}.plan.featured{background:#c9a66b;color:#17120b;border-color:#e2c58e;transform:translateY(-8px)}.plan h3{font:22px Georgia,serif;margin:0}.plan .price{font:34px Georgia,serif;margin:12px 0}.plan ul{padding-left:18px;font-size:12px;line-height:2.1}.plan .btn{margin-top:12px}.plan.featured .btn{background:#17120b;color:#f2dfbd;border-color:#17120b}
+.gallery{grid-template-columns:repeat(4,1fr)}.gallery img{width:100%;height:190px;object-fit:cover;border:1px solid var(--line)}
+.booking{background:#101010}.booking-box{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid var(--line);background:#0b0b0b}.booking-info{padding:38px;background:linear-gradient(145deg,#21190f,#0b0b0b)}.booking-info h2{font:36px Georgia,serif;margin:12px 0}.booking-info p{color:var(--muted);font-size:13px}.booking-form{padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:10px;color:var(--gold2);text-transform:uppercase;letter-spacing:1px}.field input,.field select,.field textarea{background:#151515;border:1px solid #393126;color:#fff;padding:13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.booking-form button{grid-column:1/-1}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#918a80;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:var(--gold2)}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0b0b0b;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.show{display:flex}.menu{display:block}.hero{min-height:650px;background-position:62% center}.hero-content{padding:70px 0}.barbers{grid-template-columns:repeat(2,1fr)}.booking-box{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){section{padding:60px 0}.nav{height:68px}.links{top:68px}.brand{font-size:18px}.hero h1{font-size:45px}.section-head{display:block}.section-head p{margin-top:12px}.two,.plans{grid-template-columns:1fr}.plan.featured{transform:none}.barbers{gap:10px}.card img{height:180px}.booking-form{grid-template-columns:1fr;padding:22px}.field.full{grid-column:auto}.booking-form button{grid-column:auto}.booking-info{padding:26px}.gallery img{height:145px}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="brand">SURAJ BARBER STUDIO</div>
-    <nav><a href="#services">Services</a><a href="#about">About</a><a href="#booking">Book now</a></nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="eyebrow">Professional barber service</div>
-      <h1>Look Sharp.<br>Feel Confident.</h1>
-      <p>Book your haircut or grooming appointment with Suraj. Choose a service, select a date and time, and send your booking request directly.</p>
-      <a class="btn" href="#booking">Book an appointment</a>
-    </section>
-
-    <section id="services">
-      <h2>My Services</h2>
-      <p class="sub">Choose the service you want when making your booking.</p>
-      <div class="grid">
-        <article class="card"><h3>Haircut</h3><p>Clean and stylish haircut to suit your look.</p></article>
-        <article class="card"><h3>Beard Trim</h3><p>Neat beard shaping and trimming.</p></article>
-        <article class="card"><h3>Haircut + Beard</h3><p>A complete haircut and beard grooming session.</p></article>
-        <article class="card"><h3>Hair Styling</h3><p>Finishing and styling for your preferred look.</p></article>
-      </div>
-    </section>
-
-    <section id="about" class="about">
-      <div class="about-box">
-        <div class="eyebrow">About the barber</div>
-        <h2>Suraj Mahara</h2>
-        <p class="sub">Professional Barber · 4 years of experience</p>
-        <p>I provide haircut and grooming services with care, attention and a focus on customer satisfaction. Contact me to ask about service prices and available appointment times.</p>
-        <p><strong>Phone / WhatsApp:</strong> <a href="tel:+9779811745070" style="color:var(--gold)">9811745070</a><br>
-        <strong>Email:</strong> <a href="mailto:sm9495605@gmail.com" style="color:var(--gold)">sm9495605@gmail.com</a><br>
-        <strong>Location:</strong> Nepal — add your shop's full address here.</p>
-      </div>
-    </section>
-
-    <section id="booking">
-      <h2>Book Your Appointment</h2>
-      <p class="sub">Fill in the details. Your booking request will open in WhatsApp for you to send.</p>
-      <form id="bookingForm">
-        <div><label for="client">Your name</label><input id="client" required placeholder="Enter your name"></div>
-        <div><label for="phone">Your phone number</label><input id="phone" required type="tel" placeholder="Enter your phone number"></div>
-        <div><label for="service">Select service</label>
-          <select id="service" required>
-            <option value="">Choose a service</option>
-            <option>Haircut</option><option>Beard Trim</option><option>Haircut + Beard</option><option>Hair Styling</option><option>Other / Ask me</option>
-          </select>
-        </div>
-        <div><label for="date">Appointment date</label><input id="date" type="date" required></div>
-        <div><label for="time">Preferred time</label><input id="time" type="time" required></div>
-        <div><label for="notes">Extra details (optional)</label><textarea id="notes" placeholder="Any preferred style or other message?"></textarea></div>
-        <button class="btn" type="submit">Send booking request on WhatsApp</button>
-        <div class="hint">Your appointment is not confirmed until the barber replies and confirms the time.</div>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <strong>Suraj Barber Studio</strong><br>
-    Phone: 9811745070 · Email: sm9495605@gmail.com<br>
-    © <span id="year"></span> Suraj Barber Studio
-  </footer>
-
-  <script>
-    const barberWhatsAppNumber = "9779811745070"; // Nepal country code + phone number
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    const dateInput = document.getElementById("date");
-    const today = new Date();
-    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split("T")[0];
-    dateInput.min = localToday;
-
-    document.getElementById("bookingForm").addEventListener("submit", function(event) {
-      event.preventDefault();
-      const booking = {
-        name: document.getElementById("client").value.trim(),
-        phone: document.getElementById("phone").value.trim(),
-        service: document.getElementById("service").value,
-        date: document.getElementById("date").value,
-        time: document.getElementById("time").value,
-        notes: document.getElementById("notes").value.trim()
-      };
-      const message =
-        "Hello Suraj, I would like to book an appointment.%0A%0A" +
-        "Name: " + encodeURIComponent(booking.name) + "%0A" +
-        "Phone: " + encodeURIComponent(booking.phone) + "%0A" +
-        "Service: " + encodeURIComponent(booking.service) + "%0A" +
-        "Date: " + encodeURIComponent(booking.date) + "%0A" +
-        "Preferred time: " + encodeURIComponent(booking.time) + "%0A" +
-        "Extra details: " + encodeURIComponent(booking.notes || "None");
-      window.open("https://wa.me/" + barberWhatsAppNumber + "?text=" + message, "_blank");
-    });
-  </script>
-</body>
-</html>
+<header><div class="wrap nav"><a class="brand" href="#home">SURAJ BARBER STUDIO<small>PREMIUM GROOMING EXPERIENCE</small></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">MENU</button><nav class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#barbers">Barbers</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#booking" class="btn">Book Appointment</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content"><div class="eyebrow">Premium service. Timeless style.</div><h1>Elevate your image.<br><span>Embrace your confidence.</span></h1><p>Luxury grooming and timeless style tailored for the modern gentleman. Choose your service, select a time, and send your appointment request directly to WhatsApp.</p><div class="actions"><a class="btn" href="#booking">Book Appointment</a><a class="btn outline" href="#services">Our Services</a></div><div class="features"><span>Expert barbering</span><span>Premium experience</span><span>Relax & enjoy</span></div></div></div></section>
+<section id="about"><div class="wrap section-head"><div><div class="eyebrow">Welcome to Suraj Barber Studio</div><h2>More than a haircut</h2></div><p>We believe a great haircut is about confidence, detail and personal style. Visit us for a clean, comfortable grooming experience.</p></div></section>
+<section id="barbers" style="padding-top:0"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The craft behind the cut</div><h2>Meet the barber</h2></div><p>Professional attention and care with every appointment.</p></div><div class="grid barbers"><article class="card"><img src="https://images.unsplash.com/photo-1504333638930-c8787321eee0?auto=format&fit=crop&w=700&q=80" alt="Barber portrait"><div class="card-body"><h3>Suraj Mahara</h3><div class="muted">Founder · Master Barber</div></div></article><article class="card"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80" alt="Barber working"><div class="card-body"><h3>Precision Cuts</h3><div class="muted">Clean fades & styling</div></div></article><article class="card"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=700&q=80" alt="Barber tools"><div class="card-body"><h3>Detail & Care</h3><div class="muted">Professional grooming</div></div></article><article class="card"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80" alt="Barber shop"><div class="card-body"><h3>Studio Experience</h3><div class="muted">Relax · Refresh · Renew</div></div></article></div></div></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Look sharp, feel confident</div><h2>Services & pricing</h2></div><p>Choose the service you need. Prices below are sample amounts in NPR and can be edited to match your actual rates.</p></div><div class="grid two"><div><div class="service-list"><div class="service"><div>Signature Haircut<small>Classic, modern or fade style</small></div><strong>Rs. 300</strong></div><div class="service"><div>Beard Trim<small>Shape, line-up and finish</small></div><strong>Rs. 150</strong></div><div class="service"><div>Haircut + Beard<small>Complete grooming package</small></div><strong>Rs. 400</strong></div><div class="service"><div>Hair Styling<small>Style and finish</small></div><strong>Rs. 200</strong></div><div class="service"><div>Kids Haircut<small>For children</small></div><strong>Rs. 250</strong></div></div><div class="price-note">*Please confirm final prices with the studio.</div></div><div class="card"><img style="height:100%;min-height:300px" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=85" alt="Professional haircut at barber studio"></div></div></div></section>
+<section class="members" id="membership"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The gentlemen's club</div><h2>Membership plans</h2></div><p>Optional sample plans. Contact the studio to confirm availability and benefits.</p></div><div class="grid plans"><article class="plan"><h3>Essential</h3><div class="price">Rs. 999</div><div class="muted">Per month · sample</div><ul><li>2 standard haircuts</li><li>Appointment reminders</li><li>Member service</li></ul><a class="btn outline" href="#booking">Enquire now</a></article><article class="plan featured"><h3>Premium</h3><div class="price">Rs. 1,499</div><div class="muted">Per month · sample</div><ul><li>3 standard haircuts</li><li>1 beard trim</li><li>Priority booking</li></ul><a class="btn" href="#booking">Enquire now</a></article><article class="plan"><h3>VIP</h3><div class="price">Rs. 2,499</div><div class="muted">Per month · sample</div><ul><li>Unlimited* basic trims</li><li>Priority appointments</li><li>Special member offers</li></ul><a class="btn outline" href="#booking">Enquire now</a></article></div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Our work & atmosphere</div><h2>Studio gallery</h2></div><p>A glimpse of the craft, tools and grooming experience.</p></div><div class="grid gallery"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Barber studio"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Barber cutting hair"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" alt="Haircut detail"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Barber tools"></div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-box"><div class="booking-info"><div class="eyebrow">Your fresh look starts here</div><h2>Book an appointment</h2><p>Fill in your details and tap the button. WhatsApp will open with your booking request ready to send to Suraj Barber Studio.</p><p class="gold">WhatsApp: +977 9811745070</p><p>Appointments are confirmed personally by WhatsApp.</p></div><form class="booking-form" id="bookingForm"><div class="field"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div><div class="field"><label for="phone">Your phone number</label><input id="phone" required type="tel" placeholder="98XXXXXXXX"></div><div class="field"><label for="service">Choose service</label><select id="service" required><option value="">Select a service</option><option>Signature Haircut</option><option>Beard Trim</option><option>Haircut + Beard</option><option>Hair Styling</option><option>Kids Haircut</option><option>Membership enquiry</option></select></div><div class="field"><label for="date">Preferred date</label><input id="date" type="date" required></div><div class="field"><label for="time">Preferred time</label><input id="time" type="time" required></div><div class="field"><label for="notes">Extra notes (optional)</label><input id="notes" placeholder="Any style request?"></div><button class="btn" type="submit">Send booking request on WhatsApp</button></form></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong class="gold">SURAJ BARBER STUDIO</strong><br>Premium grooming experience</div><div>WhatsApp: +977 9811745070<br>Email: sm9495605@gmail.com</div><div>© <span id="year"></span> Suraj Barber Studio. All rights reserved.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('date');dateInput.min=new Date().toISOString().split('T')[0];
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();const name=document.getElementById('name').value.trim();const phone=document.getElementById('phone').value.trim();const service=document.getElementById('service').value;const date=document.getElementById('date').value;const time=document.getElementById('time').value;const notes=document.getElementById('notes').value.trim();const message=Hello Suraj Barber Studio! I would like to request an appointment.%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0ADate: ${encodeURIComponent(date)}%0ATime: ${encodeURIComponent(time)}%0ANotes: ${encodeURIComponent(notes||'None')};window.open('https://wa.me/9779811745070?text='+message,'_blank');});
+</script>
+</body></html>
